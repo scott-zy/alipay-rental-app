@@ -1,6 +1,6 @@
 {
   "functions": {
-    "functions/generate-qrcode/index.js": {
+    "api/generate-qrcode/index.js": {
       "maxDuration": 10
     }
   }
