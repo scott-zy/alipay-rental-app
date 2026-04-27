@@ -16,7 +16,7 @@ Page({
   },
 
   // 生成二维码
-  generateQrCode() {
+  async generateQrCode() {
     const { amount, days } = this.data;
     if (!amount) {
       my.alert({ content: '请输入免押金额' });
@@ -29,14 +29,29 @@ Page({
         return;
     }
 
-    // 模拟将业务参数编码到二维码中
-    // 实际项目中，这里需要调用后端服务来生成真正的小程序码
-    const queryParams = `admin_id=${user.id}&amount=${amount * 100}&days=${days}`;
-    const mockQrData = `alipays://platformapi/startapp?appId=YOUR_APP_ID&page=pages/user-scan/index&query=${encodeURIComponent(queryParams)}`;
+    my.showLoading({ content: '正在生成二维码...' });
+
+    // 请求真实的后端云函数来生成小程序码
+    const backendUrl = `https://alipay-rental-app.vercel.app/api/generate-qrcode?amount=${amount * 100}&days=${days}&admin_id=${user.id}`;
     
-    // 为了方便前端直接显示，我们用第三方API将这个模拟的链接数据生成图片
-    const qrApi = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(mockQrData)}`;
-    this.setData({ qrCodeUrl: qrApi });
+    my.request({
+      url: backendUrl,
+      method: 'GET',
+      timeout: 30000, // 将超时时间延长到 30 秒
+      success: (res) => {
+        if (res.data && res.data.qr_code_url) {
+          this.setData({ qrCodeUrl: res.data.qr_code_url });
+        } else {
+          my.alert({ content: '生成二维码失败，请检查后端服务。' });
+        }
+      },
+      fail: (err) => {
+        my.alert({ content: `请求后端服务失败: ${err.errorMessage || '网络错误'}` });
+      },
+      complete: () => {
+        my.hideLoading();
+      }
+    });
   },
 
   // 保存二维码
