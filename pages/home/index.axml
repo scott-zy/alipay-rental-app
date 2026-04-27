@@ -1,0 +1,26 @@
+<!-- /pages/home/index.axml -->
+<view class="home-container">
+  <view class="header">
+    <view class="welcome-text">欢迎您，管理员</view>
+    <button class="nav-button" onTap="goToOrders">订单管理</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">押金设置</view>
+    <view class="form-item">
+      <text class="label">免押金额 (元)</text>
+      <input class="input" type="number" placeholder="请输入金额" onInput="onAmountInput" />
+    </view>
+    <view class="form-item">
+      <text class="label">押金期限 (天)</text>
+      <input class="input" type="number" placeholder="默认30天" onInput="onDaysInput" />
+    </view>
+    <button class="button primary-button" onTap="generateQrCode">生成免押二维码</button>
+  </view>
+
+  <view a:if="{{qrCodeUrl}}" class="card qrcode-card">
+    <view class="card-title">请用户扫码</view>
+    <image class="qrcode-image" src="{{qrCodeUrl}}" mode="aspectFit" />
+    <button class="button secondary-button" onTap="saveQrCode">保存二维码到相册</button>
+  </view>
+</view>

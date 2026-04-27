@@ -1,0 +1,90 @@
+/* /pages/user-scan/index.acss */
+.scan-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+}
+
+.company-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.content {
+  padding-top: 30px;
+  text-align: center;
+}
+
+.amount-label {
+  font-size: 16px;
+  color: #666;
+}
+
+.amount-value {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  margin: 10px 0;
+}
+
+.zhima-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  color: #1677FF;
+}
+
+.zhima-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+
+.footer {
+  width: 100%;
+  text-align: center;
+}
+
+.agree-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  font-size: 16px;
+  text-align: center;
+  background-color: #1677FF;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.terms {
+  font-size: 12px;
+  color: #999;
+}

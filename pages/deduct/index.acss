@@ -1,0 +1,71 @@
+/* /pages/deduct/index.acss */
+.deduct-container {
+  padding: 20px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+}
+
+.info-item, .form-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-item:last-child, .form-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-size: 16px;
+  color: #333;
+}
+
+.value {
+  font-size: 16px;
+  color: #666;
+}
+
+.remaining-amount {
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.picker-value {
+  display: flex;
+  align-items: center;
+  color: #666;
+}
+
+.arrow-down {
+  width: 16px;
+  height: 16px;
+  margin-left: 5px;
+}
+
+.input {
+  text-align: right;
+  font-size: 16px;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.primary-button {
+  background-color: #1677FF;
+  color: #fff;
+}

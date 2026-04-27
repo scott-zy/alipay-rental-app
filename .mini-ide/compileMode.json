@@ -1,0 +1,11 @@
+{
+  "modes": [
+    {
+      "page": "pages/user-scan/index",
+      "query": "",
+      "debugAppxSceneCode": "null",
+      "pageQuery": "admin_id=103fbc64-8565-4fbe-b5b6-c62583b64ca7&amount=100000&days=30",
+      "title": "pages/home/index"
+    }
+  ]
+}

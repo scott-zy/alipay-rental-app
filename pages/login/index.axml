@@ -1,0 +1,11 @@
+<!-- /pages/login/index.axml -->
+<view class="login-container">
+  <view class="title">管理员登录</view>
+  <view class="form-group">
+    <input class="input-field" placeholder="请输入手机号码" onInput="onInputPhone" />
+  </view>
+  <view class="form-group">
+    <input class="input-field" type="password" placeholder="请输入密码" onInput="onInputPassword" />
+  </view>
+  <button class="login-button" onTap="onLogin">登录</button>
+</view>

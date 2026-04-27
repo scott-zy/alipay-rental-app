@@ -1,0 +1,22 @@
+<!-- /pages/user-scan/index.axml -->
+<view class="scan-container">
+  <view class="card">
+    <view class="header">
+      <image class="logo" src="/images/logo.png" mode="aspectFit" />
+      <view class="company-name">YOLO租车</view>
+    </view>
+    <view class="content">
+      <view class="amount-label">需支付押金</view>
+      <view class="amount-value">¥ {{amount / 100}}</view>
+      <view class="zhima-info">
+        <image class="zhima-icon" src="/images/zhima.png" mode="aspectFit" />
+        <text>芝麻分达标可减免押金</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer">
+    <button class="agree-button" onTap="onAgreeAndSign">同意协议并免押</button>
+    <view class="terms">点击即表示同意《芝麻信用免押协议》</view>
+  </view>
+</view>

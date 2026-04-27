@@ -1,0 +1,40 @@
+/* /pages/login/index.acss */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  background-color: #f7f7f7;
+  height: 100vh;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.form-group {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1677FF; /* 支付宝蓝 */
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}

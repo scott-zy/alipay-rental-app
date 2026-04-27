@@ -1,0 +1,31 @@
+<!-- /pages/deduct/index.axml -->
+<view class="deduct-container">
+  <view class="card">
+    <view class="info-item">
+      <text class="label">客户姓名</text>
+      <text class="value">{{order.customer_name}}</text>
+    </view>
+    <view class="info-item">
+      <text class="label">剩余押金额度</text>
+      <text class="value remaining-amount">¥{{(order.deposit_amount - totalDeductions) / 100}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="form-item">
+      <text class="label">扣款项目</text>
+      <picker onChange="onTypeChange" value="{{typeIndex}}" range="{{typeOptions}}">
+        <view class="picker-value">
+          {{typeOptions[typeIndex]}}
+          <image class="arrow-down" src="/images/arrow-down.png" />
+        </view>
+      </picker>
+    </view>
+    <view class="form-item">
+      <text class="label">扣款金额 (元)</text>
+      <input class="input" type="number" placeholder="请输入金额" onInput="onAmountInput" />
+    </view>
+  </view>
+
+  <button class="button primary-button" onTap="onApplyDeduction">申请扣款</button>
+</view>

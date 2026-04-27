@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/home/index",
+    "pages/orders/index",
+    "pages/deduct/index",
+    "pages/user-scan/index"
+  ],
+  "window": {
+    "defaultTitle": "租车免押管理",
+    "titleBarColor": "#1677FF",
+    "backgroundColor": "#f0f2f5"
+  }
+}

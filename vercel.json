@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "functions/generate-qrcode/index.js": {
+      "maxDuration": 10
+    }
+  }
+}

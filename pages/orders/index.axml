@@ -1,0 +1,43 @@
+<!-- /pages/orders/index.axml -->
+<view class="orders-container">
+  <view class="search-bar">
+    <input class="search-input" placeholder="搜索用户姓名/电话" onInput="onSearchInput" onConfirm="onSearch" />
+  </view>
+
+  <scroll-view scroll-y="true" class="order-list">
+    <view a:if="{{orders.length === 0}}" class="empty-state">
+      <text>暂无订单</text>
+    </view>
+
+    <view a:for="{{orders}}" a:key="{{item.id}}" class="order-card">
+      <view class="card-header">
+        <view class="user-info">
+          <view class="user-name">{{item.customer_name}}</view>
+          <view class="user-phone">{{item.customer_phone}}</view>
+        </view>
+      </view>
+      <view class="card-body">
+        <view class="info-row">
+          <text>免押金额:</text>
+          <text class="amount">¥{{item.deposit_amount / 100}}</text>
+        </view>
+        <view class="info-row">
+          <text>剩余天数:</text>
+          <text>{{item.remaining_days}} 天</text>
+        </view>
+        <view class="info-row">
+          <text>剩余押金额度:</text>
+          <text>¥{{(item.deposit_amount - (item.total_deductions || 0)) / 100}}</text>
+        </view>
+         <view class="info-row total-deductions">
+          <text>累计扣款:</text>
+          <text>¥{{(item.total_deductions || 0) / 100}}</text>
+        </view>
+      </view>
+      <view class="card-footer">
+        <button class="button danger-button" onTap="onCancel" data-id="{{item.id}}">撤销</button>
+        <button class="button primary-button" onTap="onDeduct" data-id="{{item.id}}">扣款</button>
+      </view>
+    </view>
+  </scroll-view>
+</view>
